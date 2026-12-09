@@ -1,0 +1,473 @@
+{
+  "currency": "USD",
+  "heading": {
+    "title": {
+      "zh": "2026-2027 國際桃李盃區域賽報名費",
+      "en": "2026–2027 Taoli World Regional Entry Fee"
+    },
+    "title2": {
+      "zh": "學校與賽區",
+      "en": "School and Region"
+    }
+  },
+  "party": [
+    {
+      "id": "show_school",
+      "type": "text",
+      "label": {
+        "zh": "學校名稱",
+        "en": "Organization Name"
+      }
+    },
+    {
+      "id": "show_city",
+      "type": "radio",
+      "label": {
+        "zh": "比賽賽區",
+        "en": "Region"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "北加",
+            "en": "Northern California"
+          }
+        },
+        {
+          "label": {
+            "zh": "卡爾加里",
+            "en": "Calgary"
+          }
+        },
+        {
+          "label": {
+            "zh": "多倫多",
+            "en": "Toronto"
+          }
+        },
+        {
+          "label": {
+            "zh": "拉斯維加斯",
+            "en": "Las Vegas"
+          }
+        },
+        {
+          "label": {
+            "zh": "芝加哥",
+            "en": "Chicago"
+          }
+        },
+        {
+          "label": {
+            "zh": "錄播",
+            "en": "Recorded"
+          }
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": {
+        "zh": "單人舞／雙人舞／三人舞",
+        "en": "Solo / Duet / Trio"
+      },
+      "heading": {
+        "zh": "2026-2027 國際桃李盃區域賽報名費",
+        "en": "2026–2027 Taoli World Regional Entry Fee"
+      },
+      "hints": {
+        "time": [
+          {
+            "zh": "含 3 分鐘",
+            "en": "3 min included"
+          }
+        ]
+      },
+      "fields": [
+        {
+          "type": "radio",
+          "label": {
+            "zh": "舞蹈類別",
+            "en": "Dance type"
+          },
+          "options": [
+            {
+              "label": {
+                "zh": "單人舞",
+                "en": "Solo"
+              },
+              "prices": {
+                "online": {
+                  "priceMinor": 21500,
+                  "priceId": "price_1UjpFEAZnqEigZm3VwcrhEiK"
+                },
+                "offline": {
+                  "priceMinor": 20000,
+                  "priceId": "price_1UeT5nAZnqEigZm3jMQCWFiK"
+                }
+              },
+              "pickHints": {
+                "name": [
+                  "time"
+                ],
+                "item": 1
+              }
+            },
+            {
+              "label": {
+                "zh": "雙人舞",
+                "en": "Duet"
+              },
+              "prices": {
+                "online": {
+                  "priceMinor": 23400,
+                  "priceId": "price_1Ujp57AZnqEigZm3bWuzy2to"
+                },
+                "offline": {
+                  "priceMinor": 20400,
+                  "priceId": "price_1UenRUAZnqEigZm3p0ZRgOV1"
+                }
+              },
+              "pickHints": {
+                "name": [
+                  "time"
+                ],
+                "item": 1
+              }
+            },
+            {
+              "label": {
+                "zh": "三人舞",
+                "en": "Trio"
+              },
+              "prices": {
+                "online": {
+                  "priceMinor": 35100,
+                  "priceId": "price_1UjpJLAZnqEigZm3r5rGwB4j"
+                },
+                "offline": {
+                  "priceMinor": 30600,
+                  "priceId": "price_1UfUP2AZnqEigZm37ytBBqXx"
+                }
+              },
+              "pickHints": {
+                "name": [
+                  "time"
+                ],
+                "item": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "label": {
+            "zh": "額外時長",
+            "en": "Extra time"
+          },
+          "placeholder": {
+            "zh": "請選擇時長",
+            "en": "Select performance length"
+          },
+          "useHints": [
+            "time"
+          ],
+          "options": [
+            {
+              "label": {
+                "zh": "不加時",
+                "en": "No extra time"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 30 秒 (+USD 25.00)",
+                "en": "Extra 30 sec (+USD 25.00)"
+              },
+              "prices": {
+                "priceMinor": 2500,
+                "priceId": "price_1UeVJIAZnqEigZm3aFnHDVqN"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 1 分鐘 (+USD 50.00)",
+                "en": "Extra 1 min (+USD 50.00)"
+              },
+              "prices": {
+                "priceMinor": 5000,
+                "priceId": "price_1UenX1AZnqEigZm3phFsrgfG"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 1 分 30 秒 (+USD 75.00)",
+                "en": "Extra 1 min 30 sec (+USD 75.00)"
+              },
+              "prices": {
+                "priceMinor": 7500,
+                "priceId": "price_1UfUe0AZnqEigZm3KGFwB9PU"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 2 分鐘 (+USD 100.00)",
+                "en": "Extra 2 min (+USD 100.00)"
+              },
+              "prices": {
+                "priceMinor": 10000,
+                "priceId": "price_1UfUfQAZnqEigZm370YOTX7j"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": {
+            "zh": "舞蹈名稱（Performance）",
+            "en": "Performance Name"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "群舞",
+        "en": "Group Dance"
+      },
+      "heading": {
+        "zh": "2026-2027 國際桃李盃區域賽報名費",
+        "en": "2026–2027 Taoli World Regional Entry Fee"
+      },
+      "hints": {
+        "time": [
+          {
+            "zh": "含 4 分鐘",
+            "en": "4 min included"
+          },
+          {
+            "zh": "含 5 分鐘",
+            "en": "5 min included"
+          },
+          {
+            "zh": "含 7 分鐘",
+            "en": "7 min included"
+          }
+        ],
+        "dancer": [
+          {
+            "zh": "4–10",
+            "en": "4–10"
+          },
+          {
+            "zh": "11–24",
+            "en": "11–24"
+          },
+          {
+            "zh": "25+",
+            "en": "25+"
+          }
+        ]
+      },
+      "fields": [
+        {
+          "type": "radio",
+          "label": {
+            "zh": "舞蹈類別",
+            "en": "Dance type"
+          },
+          "options": [
+            {
+              "label": {
+                "zh": "小群舞",
+                "en": "Small Group"
+              },
+              "dancers": {
+                "min": 4,
+                "max": 10
+              },
+              "pickHints": {
+                "name": [
+                  "time",
+                  "dancer"
+                ],
+                "item": 1
+              }
+            },
+            {
+              "label": {
+                "zh": "大群舞",
+                "en": "Large Group"
+              },
+              "dancers": {
+                "min": 11,
+                "max": 24
+              },
+              "pickHints": {
+                "name": [
+                  "time",
+                  "dancer"
+                ],
+                "item": 2
+              }
+            },
+            {
+              "label": {
+                "zh": "劇目",
+                "en": "Production"
+              },
+              "dancers": {
+                "min": 25
+              },
+              "pickHints": {
+                "name": [
+                  "time",
+                  "dancer"
+                ],
+                "item": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "number",
+          "label": {
+            "zh": "參賽人數",
+            "en": "Number of dancers"
+          },
+          "placeholder": {
+            "zh": "請輸入人數",
+            "en": "Enter dancer count"
+          },
+          "useHints": [
+            "dancer"
+          ],
+          "prices": {
+            "online": {
+              "priceMinor": 9500,
+              "priceId": "price_1UjprEAZnqEigZm3kDYAZCsp"
+            },
+            "offline": {
+              "priceMinor": 8000,
+              "priceId": "price_1Uev7zAZnqEigZm3UuWltGF2"
+            }
+          },
+          "range": "dancers"
+        },
+        {
+          "type": "select",
+          "label": {
+            "zh": "額外時長",
+            "en": "Extra time"
+          },
+          "placeholder": {
+            "zh": "請選擇時長",
+            "en": "Select performance length"
+          },
+          "useHints": [
+            "time"
+          ],
+          "options": [
+            {
+              "label": {
+                "zh": "不加時",
+                "en": "No extra time"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 30 秒 (+USD 25.00)",
+                "en": "Extra 30 sec (+USD 25.00)"
+              },
+              "prices": {
+                "priceMinor": 2500,
+                "priceId": "price_1UeVJIAZnqEigZm3aFnHDVqN"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 1 分鐘 (+USD 50.00)",
+                "en": "Extra 1 min (+USD 50.00)"
+              },
+              "prices": {
+                "priceMinor": 5000,
+                "priceId": "price_1UenX1AZnqEigZm3phFsrgfG"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 1 分 30 秒 (+USD 75.00)",
+                "en": "Extra 1 min 30 sec (+USD 75.00)"
+              },
+              "prices": {
+                "priceMinor": 7500,
+                "priceId": "price_1UfUe0AZnqEigZm3KGFwB9PU"
+              }
+            },
+            {
+              "label": {
+                "zh": "加時 2 分鐘 (+USD 100.00)",
+                "en": "Extra 2 min (+USD 100.00)"
+              },
+              "prices": {
+                "priceMinor": 10000,
+                "priceId": "price_1UfUfQAZnqEigZm370YOTX7j"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": {
+            "zh": "舞蹈名稱（Performance）",
+            "en": "Performance Name"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "其他費用",
+        "en": "Miscellaneous Fees"
+      },
+      "heading": {
+        "zh": "2026-2027 國際桃李盃其他費用",
+        "en": "2026–2027 Taoli World Miscellaneous Fees"
+      },
+      "hints": {
+        "range": [
+          {
+            "zh": "請輸入最低1美金，最高999美金",
+            "en": "USD 1.00 - USD 999.00"
+          }
+        ]
+      },
+      "fields": [
+        {
+          "type": "price",
+          "label": {
+            "zh": "付费金额",
+            "en": "Amount"
+          },
+          "range": {
+            "min": 100,
+            "max": 99900
+          },
+          "productId": "prod_Vi0NwcAOmxuz1y",
+          "useHints": [
+            "range"
+          ]
+        },
+        {
+          "id": "show_notes",
+          "type": "text",
+          "label": {
+            "zh": "費用說明",
+            "en": "Notes"
+          }
+        }
+      ]
+    }
+  ]
+}

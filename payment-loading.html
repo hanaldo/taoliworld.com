@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#f4eff9" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <title>正在建立帳單…｜泛美舞蹈聯盟</title>
+  <style>
+    :root {
+      color: #33243e;
+      background: #fcfafc;
+      font-family: "DM Sans", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      justify-items: center;
+      align-items: center;
+      padding: 24px 24px 20px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(103, 71, 129, 0.08), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(166, 38, 57, 0.08), transparent 45%),
+        #fcfafc;
+    }
+
+    main {
+      width: min(100%, 440px);
+      padding: 36px 28px 34px;
+      border: 1px solid #ded5e5;
+      border-radius: 24px 6px 24px 6px;
+      background: #fbf8fa;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(51, 36, 62, 0.06);
+    }
+
+    .logo {
+      display: block;
+      width: min(220px, 72%);
+      height: auto;
+      margin: 0 auto 28px;
+    }
+
+    .spinner {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 24px;
+      border: 4px solid #e9e0eb;
+      border-top-color: #a62639;
+      border-radius: 50%;
+      animation: spin 0.85s linear infinite;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      line-height: 1.4;
+      color: #33243e;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #5b4d66;
+    }
+
+    footer {
+      padding-top: 20px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #7d7284;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .spinner {
+        animation: none;
+        border-color: #a62639;
+        border-style: dashed;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main role="status" aria-live="polite">
+    <img class="logo" src="./images/branding/pacda-logo.png" alt="泛美舞蹈聯盟 Pan America Chinese Dance Alliance" />
+    <div class="spinner" aria-hidden="true"></div>
+    <h1 id="heading">正在建立帳單，請稍候…</h1>
+    <p id="message">請耐心等候，切勿關閉此視窗，完成後將自動跳轉。</p>
+  </main>
+  <footer id="copyright">© 泛美舞蹈聯盟（PACDA） · 版權所有</footer>
+  <script>
+    const params = new URLSearchParams(location.search)
+    const isEn = params.get("lang") === "en"
+    const isOffline = params.get("mode") !== "online"
+    const year = new Date().getFullYear()
+    const copy = isOffline
+      ? (isEn
+        ? {
+          lang: "en",
+          title: "Creating Invoice… | PACDA",
+          heading: "Creating your invoice…",
+          message: "Please wait and do not close this window. You will be redirected automatically.",
+          copyright: `© ${year} Pan America Chinese Dance Alliance (PACDA). All rights reserved.`
+        }
+        : {
+          lang: "zh-Hant",
+          title: "正在建立帳單…｜泛美舞蹈聯盟",
+          heading: "正在建立帳單，請稍候…",
+          message: "請耐心等候，切勿關閉此視窗，完成後將自動跳轉。",
+          copyright: `© ${year} 泛美舞蹈聯盟（PACDA） · 版權所有`
+        })
+      : (isEn
+        ? {
+          lang: "en",
+          title: "Opening Checkout… | PACDA",
+          heading: "Opening checkout…",
+          message: "Please wait and do not close this window. You will be redirected automatically.",
+          copyright: `© ${year} Pan America Chinese Dance Alliance (PACDA). All rights reserved.`
+        }
+        : {
+          lang: "zh-Hant",
+          title: "正在開啟付款頁面…｜泛美舞蹈聯盟",
+          heading: "正在開啟付款頁面，請稍候…",
+          message: "請耐心等候，切勿關閉此視窗，完成後將自動跳轉。",
+          copyright: `© ${year} 泛美舞蹈聯盟（PACDA） · 版權所有`
+        })
+
+    document.documentElement.lang = copy.lang
+    document.title = copy.title
+    document.getElementById("heading").textContent = copy.heading
+    document.getElementById("message").textContent = copy.message
+    document.getElementById("copyright").textContent = copy.copyright
+  </script>
+</body>
+
+</html>
