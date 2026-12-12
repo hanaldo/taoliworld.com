@@ -105,7 +105,8 @@
                 "offline": {
                   "priceMinor": 20000,
                   "priceId": "price_1UeT5nAZnqEigZm3jMQCWFiK"
-                }
+                },
+                "discount": true
               },
               "pickHints": {
                 "name": [
@@ -127,7 +128,8 @@
                 "offline": {
                   "priceMinor": 20400,
                   "priceId": "price_1UenRUAZnqEigZm3p0ZRgOV1"
-                }
+                },
+                "discount": true
               },
               "pickHints": {
                 "name": [
@@ -149,7 +151,8 @@
                 "offline": {
                   "priceMinor": 30600,
                   "priceId": "price_1UfUP2AZnqEigZm37ytBBqXx"
-                }
+                },
+                "discount": true
               },
               "pickHints": {
                 "name": [
@@ -351,7 +354,8 @@
             "offline": {
               "priceMinor": 8000,
               "priceId": "price_1Uev7zAZnqEigZm3UuWltGF2"
-            }
+            },
+            "discount": true
           },
           "range": "dancers"
         },
@@ -457,7 +461,13 @@
           "productId": "prod_Vi0NwcAOmxuz1y",
           "useHints": [
             "range"
-          ]
+          ],
+          "fee": {
+            "online": {
+              "name": "信用卡/借記卡的5%處理費",
+              "value": 0.05
+            }
+          }
         },
         {
           "id": "show_notes",
