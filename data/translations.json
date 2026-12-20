@@ -527,6 +527,10 @@
     "zh": "演出與榮譽查詢",
     "en": "Find performances & awards"
   },
+  "awards_construction_notice": {
+    "zh": "搜尋功能還在建設中，完整資料庫即將到來。",
+    "en": "Search is still under construction. The full database is coming soon."
+  },
   "awards_demo": {
     "zh": "示範資料",
     "en": "Demo data"
