@@ -387,13 +387,25 @@
     "zh": "藝術寄語",
     "en": "WORDS OF INSPIRATION"
   },
-  "pan_message_placeholder": {
-    "zh": "此處呈現潘志濤教授的寄語",
-    "en": "A message from Professor Pan Zhitao will appear here."
+  "pan_message_p1": {
+    "zh": "1985年，我在北京舞蹈學院發起了首屆「桃李盃」，希望為中國舞蹈人才的成長搭建一個舞臺。30年後，我又與潘琪兒老師在北美共同發起了國際桃李盃，讓這份對舞蹈教育的熱忱，跨越山海，在海外生根。",
+    "en": "In 1985, I founded the inaugural Taoli Cup at the Beijing Dance Academy, hoping to build a stage where Chinese dance talent could grow. Thirty years later, together with Ms. Cheer Pan in North America, I co-founded the Taoli World Dance Competition, carrying this devotion to dance education across mountains and seas to take root overseas."
   },
-  "pan_message_pending": {
-    "zh": "正式引言待提供",
-    "en": "Official message to be provided"
+  "pan_message_p2": {
+    "zh": "時光荏苒，初心未變。我始終牽掛著中國舞，也牽掛著每一個熱愛中國舞的人。無論身在何處，都希望你們在舞蹈中認識自己的文化，在傳承中建立自信，帶著自己的根與世界交流。",
+    "en": "As the years pass, my original aspiration remains unchanged. Chinese dance—and everyone who loves it—is always close to my heart. Wherever you may be, I hope that through dance you come to know your culture, build confidence through heritage, and carry your roots as you connect with the world."
+  },
+  "pan_message_closing": {
+    "zh": "讓中國舞走向世界，讓熱愛中國舞的人擁有一個世界的舞臺。",
+    "en": "Bring Chinese dance to the world, and give all who love Chinese dance a world stage."
+  },
+  "pan_message_read_more": {
+    "zh": "閱讀完整寄語",
+    "en": "Read full message"
+  },
+  "pan_message_title": {
+    "zh": "潘志濤教授寄語",
+    "en": "Message from Professor Pan Zhitao"
   },
   "meet_preliminary": {
     "zh": "認識預賽評審團",
@@ -694,6 +706,30 @@
   "awards_suggestions_error": {
     "zh": "暫時無法載入，請稍後重試。",
     "en": "Unable to load suggestions. Please try again."
+  },
+  "ig_follow": {
+    "zh": "追蹤",
+    "en": "Follow"
+  },
+  "ig_view_more": {
+    "zh": "前往 Instagram 查看更多動態",
+    "en": "View more on Instagram"
+  },
+  "ig_view_original": {
+    "zh": "在 Instagram 查看原文",
+    "en": "View on Instagram"
+  },
+  "ig_close": {
+    "zh": "關閉預覽",
+    "en": "Close preview"
+  },
+  "ig_prev_photo": {
+    "zh": "上一張照片",
+    "en": "Previous photo"
+  },
+  "ig_next_photo": {
+    "zh": "下一張照片",
+    "en": "Next photo"
   },
   "seo_home_title": {
     "zh": "泛美國際桃李盃舞蹈大賽｜Taoli World Dance Competition",
