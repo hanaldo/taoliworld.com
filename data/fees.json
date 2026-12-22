@@ -445,13 +445,19 @@
             "zh": "請輸入最低1美金，最高999美金",
             "en": "USD 1.00 - USD 999.00"
           }
+        ],
+        "transfer": [
+          {
+            "zh": "大額費用建議使用轉賬付款",
+            "en": "Offline payment is recommended for larger amounts"
+          }
         ]
       },
       "fields": [
         {
           "type": "price",
           "label": {
-            "zh": "付费金额",
+            "zh": "付費金額",
             "en": "Amount"
           },
           "range": {
@@ -461,13 +467,7 @@
           "productId": "prod_Vi0NwcAOmxuz1y",
           "useHints": [
             "range"
-          ],
-          "fee": {
-            "online": {
-              "name": "信用卡/借記卡的5%處理費",
-              "value": 0.05
-            }
-          }
+          ]
         },
         {
           "id": "show_notes",
@@ -475,7 +475,10 @@
           "label": {
             "zh": "費用說明",
             "en": "Notes"
-          }
+          },
+          "useHints": [
+            "transfer"
+          ]
         }
       ]
     }
