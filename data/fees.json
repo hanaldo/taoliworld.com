@@ -99,8 +99,8 @@
               },
               "prices": {
                 "online": {
-                  "priceMinor": 21500,
-                  "priceId": "price_1UjpFEAZnqEigZm3VwcrhEiK"
+                  "priceMinor": 21000,
+                  "priceId": "price_1UpIbQAZnqEigZm3mh1N2jvn"
                 },
                 "offline": {
                   "priceMinor": 20000,
@@ -122,7 +122,7 @@
               },
               "prices": {
                 "online": {
-                  "priceMinor": 23400,
+                  "priceMinor": 21600,
                   "priceId": "price_1Ujp57AZnqEigZm3bWuzy2to"
                 },
                 "offline": {
@@ -145,8 +145,8 @@
               },
               "prices": {
                 "online": {
-                  "priceMinor": 35100,
-                  "priceId": "price_1UjpJLAZnqEigZm3r5rGwB4j"
+                  "priceMinor": 32400,
+                  "priceId": "price_1UpIdKAZnqEigZm3d7ScnAMD"
                 },
                 "offline": {
                   "priceMinor": 30600,
@@ -348,8 +348,8 @@
           ],
           "prices": {
             "online": {
-              "priceMinor": 9500,
-              "priceId": "price_1UjprEAZnqEigZm3kDYAZCsp"
+              "priceMinor": 8500,
+              "priceId": "price_1UpIePAZnqEigZm3fmRJZXPT"
             },
             "offline": {
               "priceMinor": 8000,

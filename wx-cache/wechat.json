@@ -1,0 +1,74 @@
+{
+    "account": "泛美舞蹈",
+    "updatedAt": "2026-12-21T23:44:03+00:00",
+    "articles": [
+        {
+            "id": "8W8XAMBXVr0CzJ_nDW7LsA",
+            "timestamp": "2026-12-17T03:50:19+00:00",
+            "title": {
+                "zh": "拾光同行 · 邁向十二年｜第五篇：回到未知開始的那個路口（圖集回顧）",
+                "en": "Walking Together Through Time · Toward Year Twelve | Part Five: Back to the Crossroads Where the Unknown Began (Photo Retrospective)"
+            },
+            "cover": "wx-cache/images/wx-8W8XAMBXVr0CzJ_nDW7LsA.jpg",
+            "url": "https://mp.weixin.qq.com/s/8W8XAMBXVr0CzJ_nDW7LsA",
+            "contentFile": "wx-cache/articles/8W8XAMBXVr0CzJ_nDW7LsA.json",
+            "textCount": 32,
+            "imageCount": 17,
+            "excerpt": {
+                "zh": "回到2019年末至2020年初，透過珍貴的歷史照片與紀錄，重新回顧疫情最初的日子。 全年每個固定節點，每一步都走得扎實：",
+                "en": "Let’s return to late 2019 and early 2020, and revisit the first days of the pandemic through precious historical photos and records. At every milestone throughout the year, we moved forward with purpose:"
+            }
+        },
+        {
+            "id": "HKnLwiDfuhT7e1pDA4rkcg",
+            "timestamp": "2026-12-02T10:37:57+00:00",
+            "title": {
+                "zh": "拾光同行・邁向十二年｜第四篇：雲端不停轉——2020年之後，泛美如何把「不能相聚」變成「傳得更遠」",
+                "en": "Gathering Moments, Moving Forward into Year Twelve | Part 4: Keeping Dance in Motion Online—How PACDA Turned “Unable to Gather” into “Reaching Further” After 2020"
+            },
+            "cover": "wx-cache/images/wx-HKnLwiDfuhT7e1pDA4rkcg.jpg",
+            "url": "https://mp.weixin.qq.com/s/HKnLwiDfuhT7e1pDA4rkcg",
+            "contentFile": "wx-cache/articles/HKnLwiDfuhT7e1pDA4rkcg.json",
+            "textCount": 190,
+            "imageCount": 25,
+            "excerpt": {
+                "zh": "2020年，對全世界來說，都是不平凡的一年。 突如其來的疫情，打亂了原本熟悉的生活節奏。學校停課、劇場關閉、演出取消，舞蹈教室裡的音樂聲也漸漸安靜了下來。",
+                "en": "2020 was an extraordinary year for the entire world. The sudden pandemic disrupted the rhythms of everyday life. Schools closed, theaters shut their doors, performances were canceled, and the music in dance studios gradually fell silent."
+            }
+        },
+        {
+            "id": "4qPwrfpHGttErXFE5lgLHg",
+            "timestamp": "2026-11-19T03:54:55+00:00",
+            "title": {
+                "zh": "守正如根，創新似枝｜桃李（TAOLI®），帶著中國舞蹈審美遠行——2018年，國際賽事品牌註冊與保護",
+                "en": "Rooted in Tradition, Branching Out Through Innovation | Taoli (TAOLI®): Bringing Chinese Dance Aesthetics to the World — International Competition Brand Registration and Protection in 2018"
+            },
+            "cover": "wx-cache/images/wx-4qPwrfpHGttErXFE5lgLHg.jpg",
+            "url": "https://mp.weixin.qq.com/s/4qPwrfpHGttErXFE5lgLHg",
+            "contentFile": "wx-cache/articles/4qPwrfpHGttErXFE5lgLHg.json",
+            "textCount": 110,
+            "imageCount": 12,
+            "excerpt": {
+                "zh": "從「桃李」到「TAOLI®」： 在中國舞蹈界，「桃李」兩個字有著特殊的意義。",
+                "en": "From “Taoli” to “TAOLI®”: In the world of Chinese dance, the name “Taoli” holds special meaning."
+            }
+        },
+        {
+            "id": "mbsl4itxDIaN-F1_RRElqQ",
+            "timestamp": "2026-11-06T15:11:11+00:00",
+            "title": {
+                "zh": "2026–2027 泛美國際桃李盃舞蹈大賽正式開放報名！",
+                "en": "Registration Is Now Open for the 2026–2027 Taoli World Dance Competition!"
+            },
+            "cover": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ.jpg",
+            "url": "https://mp.weixin.qq.com/s/mbsl4itxDIaN-F1_RRElqQ",
+            "contentFile": "wx-cache/articles/mbsl4itxDIaN-F1_RRElqQ.json",
+            "textCount": 72,
+            "imageCount": 7,
+            "excerpt": {
+                "zh": "TAOLI WORLD DANCE COMPETITION 從世界各地，匯聚同一舞台",
+                "en": "TAOLI WORLD DANCE COMPETITION FROM EVERY REGION, TO ONE STAGE"
+            }
+        }
+    ]
+}

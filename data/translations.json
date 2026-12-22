@@ -735,6 +735,34 @@
     "zh": "下一張照片",
     "en": "Next photo"
   },
+  "wx_story_label": {
+    "zh": "桃李動態專題",
+    "en": "Taoli World Story"
+  },
+  "wx_view_original": {
+    "zh": "在微信查看原文",
+    "en": "View on WeChat"
+  },
+  "wx_article_loading": {
+    "zh": "正在載入文章內容…",
+    "en": "Loading article…"
+  },
+  "wx_article_unavailable": {
+    "zh": "暫時無法載入文章內容，請直接前往微信閱讀原文。",
+    "en": "Unable to load article content. You can read the original post on WeChat."
+  },
+  "news_filter_all": {
+    "zh": "全部",
+    "en": "All"
+  },
+  "news_filter_articles": {
+    "zh": "專題文章",
+    "en": "Features"
+  },
+  "news_filter_moments": {
+    "zh": "精彩瞬間",
+    "en": "Moments"
+  },
   "seo_home_title": {
     "zh": "泛美國際桃李盃舞蹈大賽｜Taoli World Dance Competition",
     "en": "Taoli World Dance Competition presented by PACDA"
