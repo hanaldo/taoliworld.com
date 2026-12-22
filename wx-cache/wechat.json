@@ -1,74 +1,108 @@
 {
     "account": "泛美舞蹈",
-    "updatedAt": "2026-12-21T23:44:03+00:00",
+    "updatedAt": "2026-12-22T07:34:26+00:00",
     "articles": [
         {
             "id": "8W8XAMBXVr0CzJ_nDW7LsA",
             "timestamp": "2026-12-17T03:50:19+00:00",
             "title": {
                 "zh": "拾光同行 · 邁向十二年｜第五篇：回到未知開始的那個路口（圖集回顧）",
-                "en": "Walking Together Through Time · Toward Year Twelve | Part Five: Back to the Crossroads Where the Unknown Began (Photo Retrospective)"
+                "en": "A Journey Through Time · On the Road to Year Twelve | Part 5: Back to the Crossroads Where the Unknown Began (Photo Retrospective)"
+            },
+            "excerpt": {
+                "zh": "回到2019年末至2020年初，透過珍貴的歷史照片與記錄，重新回顧疫情最初的日子。 全年每個固定節點，每一步都踩得紮實：",
+                "en": "Let’s return to late 2019 and early 2020, revisiting the earliest days of the pandemic through precious photographs and records. Every milestone throughout the year, every step taken with purpose:"
             },
             "cover": "wx-cache/images/wx-8W8XAMBXVr0CzJ_nDW7LsA.jpg",
             "url": "https://mp.weixin.qq.com/s/8W8XAMBXVr0CzJ_nDW7LsA",
             "contentFile": "wx-cache/articles/8W8XAMBXVr0CzJ_nDW7LsA.json",
             "textCount": 32,
-            "imageCount": 17,
-            "excerpt": {
-                "zh": "回到2019年末至2020年初，透過珍貴的歷史照片與紀錄，重新回顧疫情最初的日子。 全年每個固定節點，每一步都走得扎實：",
-                "en": "Let’s return to late 2019 and early 2020, and revisit the first days of the pandemic through precious historical photos and records. At every milestone throughout the year, we moved forward with purpose:"
-            }
+            "imageCount": 16
         },
         {
             "id": "HKnLwiDfuhT7e1pDA4rkcg",
             "timestamp": "2026-12-02T10:37:57+00:00",
             "title": {
-                "zh": "拾光同行・邁向十二年｜第四篇：雲端不停轉——2020年之後，泛美如何把「不能相聚」變成「傳得更遠」",
-                "en": "Gathering Moments, Moving Forward into Year Twelve | Part 4: Keeping Dance in Motion Online—How PACDA Turned “Unable to Gather” into “Reaching Further” After 2020"
+                "zh": "拾光同行・邁向十二年｜第四篇：雲端不停轉——2020年之後，泛美如何把「不能聚」變成「更能傳」",
+                "en": "Gathering Moments, Moving Toward Year Twelve | Part 4: Keeping the Momentum Online—How PACDA Turned “Unable to Gather” into “More Ways to Share” After 2020"
+            },
+            "excerpt": {
+                "zh": "2020年，對全世界來說，都是不平凡的一年。 突如其來的疫情，打亂了原本熟悉的生活節奏。學校停課、劇場關閉、演出取消，舞蹈教室裡的音樂聲也漸漸安靜了下來。",
+                "en": "2020 was an extraordinary year for the entire world. The sudden pandemic upended the rhythms of daily life. Schools closed, theaters shut down, performances were canceled, and the music in dance studios gradually fell silent."
             },
             "cover": "wx-cache/images/wx-HKnLwiDfuhT7e1pDA4rkcg.jpg",
             "url": "https://mp.weixin.qq.com/s/HKnLwiDfuhT7e1pDA4rkcg",
             "contentFile": "wx-cache/articles/HKnLwiDfuhT7e1pDA4rkcg.json",
             "textCount": 190,
-            "imageCount": 25,
-            "excerpt": {
-                "zh": "2020年，對全世界來說，都是不平凡的一年。 突如其來的疫情，打亂了原本熟悉的生活節奏。學校停課、劇場關閉、演出取消，舞蹈教室裡的音樂聲也漸漸安靜了下來。",
-                "en": "2020 was an extraordinary year for the entire world. The sudden pandemic disrupted the rhythms of everyday life. Schools closed, theaters shut their doors, performances were canceled, and the music in dance studios gradually fell silent."
-            }
+            "imageCount": 41
         },
         {
             "id": "4qPwrfpHGttErXFE5lgLHg",
             "timestamp": "2026-11-19T03:54:55+00:00",
             "title": {
                 "zh": "守正如根，創新似枝｜桃李（TAOLI®），帶著中國舞蹈審美遠行——2018年，國際賽事品牌註冊與保護",
-                "en": "Rooted in Tradition, Branching Out Through Innovation | Taoli (TAOLI®): Bringing Chinese Dance Aesthetics to the World — International Competition Brand Registration and Protection in 2018"
+                "en": "Rooted in Tradition, Growing Through Innovation | Taoli (TAOLI®): Bringing Chinese Dance Aesthetics to the World — International Competition Brand Registration and Protection in 2018"
+            },
+            "excerpt": {
+                "zh": "從「桃李」到「TAOLI®」： 01",
+                "en": "From “Taoli” to “TAOLI®”: 01"
             },
             "cover": "wx-cache/images/wx-4qPwrfpHGttErXFE5lgLHg.jpg",
             "url": "https://mp.weixin.qq.com/s/4qPwrfpHGttErXFE5lgLHg",
             "contentFile": "wx-cache/articles/4qPwrfpHGttErXFE5lgLHg.json",
-            "textCount": 110,
-            "imageCount": 12,
-            "excerpt": {
-                "zh": "從「桃李」到「TAOLI®」： 在中國舞蹈界，「桃李」兩個字有著特殊的意義。",
-                "en": "From “Taoli” to “TAOLI®”: In the world of Chinese dance, the name “Taoli” holds special meaning."
-            }
+            "textCount": 106,
+            "imageCount": 17
         },
         {
             "id": "mbsl4itxDIaN-F1_RRElqQ",
             "timestamp": "2026-11-06T15:11:11+00:00",
             "title": {
-                "zh": "2026–2027 泛美國際桃李盃舞蹈大賽正式開放報名！",
+                "zh": "2026–2027 泛美國際桃李杯舞蹈大賽正式開放報名！",
                 "en": "Registration Is Now Open for the 2026–2027 Taoli World Dance Competition!"
+            },
+            "excerpt": {
+                "zh": "桃李世界舞蹈大賽 從世界各地，走向同一個舞台",
+                "en": "TAOLI WORLD DANCE COMPETITION FROM EVERY REGION, TO ONE STAGE"
             },
             "cover": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ.jpg",
             "url": "https://mp.weixin.qq.com/s/mbsl4itxDIaN-F1_RRElqQ",
             "contentFile": "wx-cache/articles/mbsl4itxDIaN-F1_RRElqQ.json",
             "textCount": 72,
-            "imageCount": 7,
+            "imageCount": 11
+        },
+        {
+            "id": "i1rKme_UpqGS7ehBw5tkdw",
+            "timestamp": "2026-10-31T14:32:05+00:00",
+            "title": {
+                "zh": "中國舞走向世界，不能只靠一支好作品——從2017年爾灣第一期師資培訓班說起",
+                "en": "Taking Chinese Dance to the World Takes More Than One Great Performance — Reflections on the First Teacher Training Program in Irvine, 2017"
+            },
             "excerpt": {
-                "zh": "TAOLI WORLD DANCE COMPETITION 從世界各地，匯聚同一舞台",
-                "en": "TAOLI WORLD DANCE COMPETITION FROM EVERY REGION, TO ONE STAGE"
-            }
+                "zh": "｜2015—2026· 第二篇｜中國舞走向世界，不能只靠一支好作品 2017年1月，泛美中國舞蹈愛好者聯盟（PACDA）與南海岸中華文化中心在美國加州爾灣共同召開記者會，宣布推動中國民族民間舞蹈等級考試及教材在南加州的推廣。",
+                "en": "| 2015–2026 · Part Two | Taking Chinese Dance to the World Takes More Than One Great Performance In January 2017, the Pan America Chinese Dance Alliance (PACDA) and the South Coast Chinese Cultural Center held a joint press conference in Irvine, California, announcing plans to promote Chinese ethnic and folk dance examinations and teaching materials in Southern California."
+            },
+            "cover": "wx-cache/images/wx-i1rKme_UpqGS7ehBw5tkdw.jpg",
+            "url": "https://mp.weixin.qq.com/s/i1rKme_UpqGS7ehBw5tkdw",
+            "contentFile": "wx-cache/articles/i1rKme_UpqGS7ehBw5tkdw.json",
+            "textCount": 141,
+            "imageCount": 7
+        },
+        {
+            "id": "Xe2bXptGgkONgNIeBNA4pw",
+            "timestamp": "2026-10-10T00:39:10+00:00",
+            "title": {
+                "zh": "2026–2027 不止賽場，更是同行｜泛美國際桃李杯合作學校與評審團招募計畫正式啟動（繁體版）",
+                "en": "2026–2027: More Than a Competition—A Journey We Share | Taoli World Partner School and Adjudicator Recruitment Programs Launch"
+            },
+            "excerpt": {
+                "zh": "從參賽到同行｜泛美國際桃李杯正式推出合作學校計畫 十二載深耕，打造學校、教師與學生共同成長的長期舞蹈教育共同體",
+                "en": "From Competing to Growing Together | Taoli World Launches Its Partner School Program Twelve Years in the Making: Building a Lasting Dance Education Community Where Schools, Teachers, and Students Grow Together"
+            },
+            "cover": "wx-cache/images/wx-Xe2bXptGgkONgNIeBNA4pw.jpg",
+            "url": "https://mp.weixin.qq.com/s/Xe2bXptGgkONgNIeBNA4pw",
+            "contentFile": "wx-cache/articles/Xe2bXptGgkONgNIeBNA4pw.json",
+            "textCount": 42,
+            "imageCount": 8
         }
     ]
 }

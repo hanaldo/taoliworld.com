@@ -3,20 +3,44 @@
     "account": "泛美舞蹈",
     "timestamp": "2026-11-06T15:11:11+00:00",
     "title": {
-        "zh": "2026–2027 泛美國際桃李盃舞蹈大賽正式開放報名！",
+        "zh": "2026–2027 泛美國際桃李杯舞蹈大賽正式開放報名！",
         "en": "Registration Is Now Open for the 2026–2027 Taoli World Dance Competition!"
+    },
+    "excerpt": {
+        "zh": "桃李世界舞蹈大賽 從世界各地，走向同一個舞台",
+        "en": "TAOLI WORLD DANCE COMPETITION FROM EVERY REGION, TO ONE STAGE"
     },
     "cover": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ.jpg",
     "url": "https://mp.weixin.qq.com/s/mbsl4itxDIaN-F1_RRElqQ",
     "blocks": [
         {
             "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-1.jpg"
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-2.jpg"
+        },
+        {
+            "type": "image",
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-3.jpg"
+        },
+        {
+            "type": "image",
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-4.jpg"
+        },
+        {
+            "type": "image",
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-5.jpg"
+        },
+        {
+            "type": "image",
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-6.jpg"
+        },
+        {
+            "type": "image",
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-7.jpg"
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "2026–2027 泛美國際桃李盃舞蹈大賽正式開放報名！",
+                "zh": "2026–2027 泛美國際桃李杯舞蹈大賽正式開放報名！",
                 "en": "Registration Is Now Open for the 2026–2027 Taoli World Dance Competition!"
             }
         },
@@ -24,20 +48,20 @@
             "type": "heading",
             "text": {
                 "zh": "從世界各地出發，相約紐約全球總決賽",
-                "en": "From Every Corner of the World to the Global Finals in New York"
+                "en": "From Every Region to the Global Finals in New York"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "TAOLI WORLD DANCE COMPETITION",
+                "zh": "桃李世界舞蹈大賽",
                 "en": "TAOLI WORLD DANCE COMPETITION"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "從世界各地，匯聚同一舞台",
+                "zh": "從世界各地，走向同一個舞台",
                 "en": "FROM EVERY REGION, TO ONE STAGE"
             }
         },
@@ -49,81 +73,77 @@
             }
         },
         {
-            "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-2.jpg"
-        },
-        {
             "type": "paragraph",
             "text": {
-                "zh": "2026–2027 泛美國際桃李盃舞蹈大賽（The Taoli World Dance Competition）新賽季正式啟動！",
-                "en": "The 2026–2027 season of the Taoli World Dance Competition is officially underway!"
+                "zh": "2026–2027 泛美國際桃李杯舞蹈大賽（The Taoli World Dance Competition）新賽季正式啟動！",
+                "en": "The new season of the 2026–2027 Taoli World Dance Competition, presented by PACDA, is officially underway!"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "從線上海選到地區半決賽，從北美各地城市到即將加入的中國各地賽區，一場連結世界各地舞者的國際舞蹈之旅，即將再次展開。",
-                "en": "From online auditions to regional semifinals, and from cities across North America to new regional competitions launching across China, an international dance journey connecting dancers around the world is about to begin again."
+                "zh": "從線上海選到地區半決賽，從北美各地到即將加入的中國賽區，一場連結世界各地舞者的國際舞蹈之旅，即將再次展開。",
+                "en": "From online preliminaries to regional semifinals, and from cities across North America to competition regions soon to launch across China, an international dance journey connecting dancers around the world is about to begin again."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "本賽季將分為海選、地區半決賽及全球半決賽等不同階段，為來自世界各地的舞者提供展現作品、交流學習的機會。",
-                "en": "This season will feature several stages, including auditions, regional semifinals, and global semifinals, giving dancers from around the world opportunities to showcase their work, connect, and learn."
+                "zh": "本賽季將分為海選、地區半決賽及全球半決賽等不同階段，為來自世界各地的舞者提供展示作品、交流學習的機會。",
+                "en": "This season will feature several stages, including preliminary rounds, regional semifinals, and global semifinals, giving dancers from around the world opportunities to showcase their work, connect, and learn from one another."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "最終，優秀舞者將有機會於2027年7月齊聚美國紐約，共同參與泛美國際桃李盃全球總決賽。",
-                "en": "Outstanding dancers will have the opportunity to gather in New York City in July 2027 for the Taoli World Dance Competition Global Finals."
+                "zh": "最終，優秀舞者將有機會於2027年7月齊聚美國紐約，共同參與泛美國際桃李杯全球總決賽。",
+                "en": "Outstanding dancers will have the opportunity to gather in New York City in July 2027 for the PACDA Taoli World Dance Competition Global Finals."
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "無論你來自哪座城市、學習哪一種舞蹈，都歡迎加入這場跨越地域與文化的藝術交流。",
-                "en": "Whatever city you come from or style of dance you study, you’re invited to take part in this artistic exchange across regions and cultures."
+                "en": "Whatever city you call home or style of dance you study, you’re welcome to join this artistic exchange across regions and cultures."
             }
         },
         {
             "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-3.jpg"
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-9.jpg"
         },
         {
             "type": "heading",
             "text": {
                 "zh": "以中國舞為核心特色，匯聚世界多元舞種",
-                "en": "Rooted in Chinese Dance and Open to Dance Styles from Around the World"
+                "en": "Rooted in Chinese Dance, Open to Dance Styles from Around the World"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "泛美國際桃李盃舞蹈大賽自2017年創辦以來，始終秉持一個理念：",
-                "en": "Since its founding in 2017, the Taoli World Dance Competition has been guided by one core belief:"
+                "zh": "泛美國際桃李杯舞蹈大賽自2017年創辦以來，始終秉持一個理念：",
+                "en": "Since its founding in 2017, the PACDA Taoli World Dance Competition has been guided by one core principle:"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "以中國舞為核心文化特色，並向世界多元舞種開放。中國古典舞、中國民族民間舞、芭蕾舞、現代舞、當代舞、爵士舞等不同舞蹈形式，都能在這裡找到展演與交流的機會。",
-                "en": "With Chinese dance at its cultural heart, the competition welcomes dance styles from around the world. Chinese classical dance, Chinese ethnic and folk dance, ballet, modern dance, contemporary dance, jazz, and many other forms all have a place here to be showcased and shared."
+                "zh": "以中國舞為核心文化特色，並向世界多元舞種開放。中國古典舞、中國民族民間舞、芭蕾舞、現代舞、當代舞、爵士舞等不同舞蹈形式，都能在這裡找到展示與交流的機會。",
+                "en": "With Chinese dance at its cultural heart, the competition welcomes dance styles from around the world. Chinese classical dance, Chinese ethnic and folk dance, ballet, modern dance, contemporary dance, jazz, and many other styles all have the opportunity to be showcased and shared here."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "我們希望透過國際賽事，讓更多優秀的中國舞作品走向世界，也讓來自不同文化背景的舞者在同一平台上彼此欣賞、學習與交流。",
-                "en": "Through international competition, we hope to bring more outstanding Chinese dance works to the world and give dancers from diverse cultural backgrounds a shared platform to appreciate, learn from, and connect with one another."
+                "zh": "我們希望透過國際賽事，讓更多優秀的中國舞作品走向世界，也讓來自不同文化背景的舞者在同一個平台上彼此欣賞、學習與交流。",
+                "en": "Through this international competition, we hope to bring more outstanding Chinese dance works to the world and give dancers from diverse cultural backgrounds a shared platform to appreciate, learn from, and connect with one another."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "舞蹈有不同的語言，卻有相通的情感。我們希望透過舞蹈，讓世界看見中華文化的魅力，也讓中國舞者擁有更開闊的國際視野。",
-                "en": "Dance speaks in many languages, yet its emotions are universal. Through dance, we hope to share the beauty of Chinese culture with the world and help Chinese dancers broaden their international horizons."
+                "zh": "舞蹈有不同的語言，卻傳遞著相通的情感。我們希望透過舞蹈，讓世界看見中華文化的魅力，也讓中國舞者擁有更寬廣的國際視野。",
+                "en": "Dance may speak in many languages, but its emotions are universal. Through dance, we hope to share the beauty of Chinese culture with the world and give Chinese dancers a broader international perspective."
             }
         },
         {
@@ -144,13 +164,13 @@
             "type": "heading",
             "text": {
                 "zh": "第一階段：全球海選",
-                "en": "STAGE ONE: GLOBAL AUDITIONS"
+                "en": "STAGE 1: GLOBAL PRELIMINARIES"
             }
         },
         {
             "type": "heading",
             "text": {
-                "zh": "初選階段",
+                "zh": "初賽",
                 "en": "PRELIMINARY ROUND"
             }
         },
@@ -158,48 +178,48 @@
             "type": "paragraph",
             "text": {
                 "zh": "📣 新賽季海選現已正式開放報名！",
-                "en": "📣 Registration for the new season’s auditions is now officially open!"
+                "en": "📣 Registration for the new season’s preliminary round is now open!"
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "海選是本賽季的第一站，也是舞者開啟桃李國際舞蹈之旅的重要起點。",
-                "en": "The auditions are the first stop of the season and an important starting point for dancers embarking on their Taoli World journey."
+                "en": "The preliminary round is the first stop of the season and an important starting point for dancers embarking on their Taoli international dance journey."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "來自不同地區、不同年齡組別及不同舞種的選手，均可依照大賽參賽規則報名。",
-                "en": "Dancers from all regions, age groups, and dance styles are welcome to register in accordance with the competition rules."
+                "zh": "來自不同地區、不同年齡組別及不同舞種的選手，均可依照大賽參賽規則報名參加。",
+                "en": "Dancers from all regions, age divisions, and dance styles are welcome to register in accordance with the competition rules."
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "大賽透過海選，為更多舞者提供參賽機會，並依照賽事規則選拔優秀作品晉級下一階段。",
-                "en": "The auditions open the competition to more dancers, with outstanding entries selected to advance to the next stage in accordance with the competition rules."
+                "en": "The preliminary round opens the competition to more dancers, with outstanding works selected to advance according to the competition rules."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "無論是第一次參加國際舞蹈賽事的年輕舞者，還是已有豐富舞台經驗的選手，都歡迎從這裡開啟新的旅程。",
-                "en": "Whether you’re a young dancer entering an international competition for the first time or a performer with extensive stage experience, you’re welcome to begin a new journey here."
+                "zh": "無論是首次參加國際舞蹈賽事的年輕舞者，還是已累積豐富舞台經驗的選手，都歡迎從這裡開啟新的旅程。",
+                "en": "Whether you’re a young dancer entering your first international competition or an experienced performer, you’re welcome to begin a new journey here."
             }
         },
         {
             "type": "heading",
             "text": {
                 "zh": "第二階段：全球地區半決賽",
-                "en": "STAGE TWO: REGIONAL SEMIFINALS"
+                "en": "STAGE 2: REGIONAL SEMIFINALS"
             }
         },
         {
             "type": "heading",
             "text": {
-                "zh": "地區賽事",
+                "zh": "地區賽",
                 "en": "REGIONAL COMPETITIONS"
             }
         },
@@ -207,42 +227,42 @@
             "type": "paragraph",
             "text": {
                 "zh": "本賽季將在北美多個城市及線上舉辦地區半決賽。",
-                "en": "This season’s regional semifinals will be held in several North American cities and online."
+                "en": "This season, regional semifinals will be held in several North American cities and online."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "各地區的優秀舞者將透過賽事展演作品、接受專業評審，並有機會依照晉級規則進入全球總決賽。",
-                "en": "Outstanding dancers from each region will showcase their work and be evaluated by professional judges, with the opportunity to advance to the Global Finals according to the competition’s advancement rules."
+                "zh": "各地區的優秀舞者將透過賽事展示作品、接受專業評審，並有機會依照晉級規則進入全球總決賽。",
+                "en": "Outstanding dancers from each region will showcase their work and be evaluated by professional judges, with the opportunity to advance to the Global Finals in accordance with the qualification rules."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "線上賽事也為無法前往實體賽場的選手，提供更彈性的參賽方式。",
-                "en": "The online competition also offers a more flexible way to participate for dancers who cannot travel to an in-person venue."
+                "zh": "線上賽事也為無法前往實體賽場的選手，提供更靈活的參賽方式。",
+                "en": "The online competition also offers a more flexible way to participate for dancers who are unable to travel to an in-person venue."
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "線上與實體賽事並行，讓不同地區的舞者有更多交流與參與的機會。",
-                "en": "With online and in-person events, dancers in different regions have more ways to participate and connect."
+                "en": "With both online and in-person events, dancers from different regions have more opportunities to take part and connect."
             }
         },
         {
             "type": "heading",
             "text": {
                 "zh": "第三階段：紐約全球總決賽",
-                "en": "STAGE THREE: GLOBAL FINALS IN NEW YORK"
+                "en": "STAGE 3: GLOBAL FINALS IN NEW YORK"
             }
         },
         {
             "type": "heading",
             "text": {
                 "zh": "全球總決賽 · 紐約",
-                "en": "GLOBAL FINALS · NEW YORK"
+                "en": "GRAND FINALS · NEW YORK"
             }
         },
         {
@@ -262,22 +282,22 @@
         {
             "type": "paragraph",
             "text": {
-                "zh": "來自不同國家和地區的優秀舞者，將齊聚紐約全球總決賽舞台。",
-                "en": "Outstanding dancers from countries and regions around the world will come together on the stage of the Global Finals in New York."
+                "zh": "來自不同國家和地區的優秀舞者，將齊聚紐約全球總決賽的舞台。",
+                "en": "Outstanding dancers from countries and regions around the world will come together onstage at the Global Finals in New York."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "這不僅是一場舞蹈競技，也是一次跨越城市、國家與文化背景的藝術交流。",
-                "en": "More than a dance competition, this is an artistic exchange that bridges cities, countries, and cultures."
+                "zh": "這不僅是一場舞蹈競賽，也是一次跨越城市、國家與文化背景的藝術交流。",
+                "en": "More than a dance competition, this is an artistic exchange across cities, countries, and cultures."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "我們期待看見中國舞與世界多元舞種同台呈現，也期待更多年輕舞者在交流中拓展視野、成長進步。",
-                "en": "We look forward to seeing Chinese dance share the stage with styles from around the world—and to seeing young dancers broaden their horizons and grow through these exchanges."
+                "zh": "我們期待看見中國舞與世界多元舞種同台呈現，也期待更多年輕舞者在交流中拓展視野、收穫成長。",
+                "en": "We look forward to seeing Chinese dance share the stage with styles from around the world, and to seeing young dancers broaden their horizons and grow through the experience."
             }
         },
         {
@@ -289,7 +309,7 @@
         },
         {
             "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-4.jpg"
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-10.jpg"
         },
         {
             "type": "heading",
@@ -300,69 +320,69 @@
         },
         {
             "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-5.jpg"
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-11.jpg"
         },
         {
             "type": "heading",
             "text": {
                 "zh": "中國各地賽區將陸續加入",
-                "en": "Regional Competitions Across China to Join in the Coming Months"
+                "en": "Competition Regions Across China to Be Announced Soon"
             }
         },
         {
             "type": "heading",
             "text": {
-                "zh": "讓中國舞者不必出國，也能參與國際舞蹈交流",
+                "zh": "讓中國舞者不出國門，也能參與國際舞蹈交流",
                 "en": "Bringing International Dance Exchange Opportunities to Dancers in China"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "隨著泛美國際桃李盃在海外持續發展，我們也希望將更多國際藝術交流機會帶回中國。",
-                "en": "As PACDA’s Taoli World Dance Competition continues to grow internationally, we also hope to bring more opportunities for international artistic exchange to China."
+                "zh": "隨著泛美國際桃李杯在海外的發展，我們也希望把更多國際藝術交流機會帶回中國。",
+                "en": "As the Taoli World Dance Competition continues to grow overseas, we also hope to bring more opportunities for international arts exchange to China."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "繼泛美桃李國際舞蹈節等項目在中國舉辦後，新賽季將持續推動中國各地賽區的籌備與合作。",
-                "en": "Following initiatives such as the PACDA Taoli World International Dance Festival in China, the new season will continue preparations and partnerships for regional competitions across the country."
+                "zh": "繼泛美桃李國際舞蹈節等項目在中國開展之後，新賽季將繼續推進中國各地賽區的籌備與合作。",
+                "en": "Following the launch of initiatives in China such as the PACDA Taoli World International Dance Festival, preparations and partnerships for regional competitions across China will continue in the new season."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "目前，中國多個省市的賽事及交流項目正陸續協調中，具體城市、舉辦時間與報名安排將逐步公布。",
-                "en": "Competition and exchange programs are currently being coordinated in several provinces and cities across China. Details—including locations, dates, and registration information—will be announced as they are confirmed."
+                "zh": "目前，中國多個省市的賽事及交流項目正在陸續協調中，具體城市、舉辦時間和報名安排將逐步公布。",
+                "en": "Competitions and exchange programs in several provinces and cities across China are currently being coordinated. Details about locations, dates, and registration will be announced in due course."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "未來，我們希望透過中國各地的賽事與國際舞蹈交流活動，讓更多中國舞者在當地就能接觸國際賽事，也為優秀作品創造與海外舞者交流的機會。",
-                "en": "Through competitions and international dance exchange events across China, we hope to give more Chinese dancers access to international competitions close to home and create opportunities for outstanding works to be shared with dancers from around the world."
+                "zh": "未來，我們希望通過中國各地的賽事與國際舞蹈交流活動，讓更多中國舞者在本地就能接觸國際賽事，也為優秀作品創造與海外舞者交流的機會。",
+                "en": "Through competitions and international dance exchange events across China, we hope to give more dancers in China the chance to take part in international competitions close to home—and create opportunities for outstanding works to be shared with dancers from abroad."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "與此同時，我們也期待吸引更多海外舞者來到中國，感受中華文化、學習中國舞，並與中國的舞者和藝術教育工作者面對面交流。",
-                "en": "At the same time, we hope to welcome more dancers from around the world to China to experience Chinese culture, study Chinese dance, and connect face-to-face with Chinese dancers and arts educators."
+                "zh": "與此同時，也期待吸引更多海外舞者來到中國，感受中華文化，學習中國舞蹈，與中國的舞者和藝術教育工作者面對面交流。",
+                "en": "At the same time, we look forward to welcoming more dancers from abroad to China to experience Chinese culture, learn Chinese dance, and connect in person with dancers and arts educators in China."
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "讓中國舞走向世界，也讓世界舞蹈走進中國。",
-                "en": "Bringing Chinese dance to the world—and the world’s dance traditions to China."
+                "en": "Bringing Chinese dance to the world—and the world of dance to China."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "這始終是 PACDA 泛美國際桃李盃希望推動的雙向文化交流。",
-                "en": "This two-way cultural exchange has always been at the heart of PACDA’s Taoli World Dance Competition."
+                "zh": "這始終是泛美國際桃李杯希望推動的雙向文化交流。",
+                "en": "This two-way cultural exchange has always been at the heart of the Taoli World Dance Competition."
             }
         },
         {
@@ -382,43 +402,43 @@
         {
             "type": "paragraph",
             "text": {
-                "zh": "在 PACDA 泛美國際桃李盃，我們始終相信，舞蹈比賽的意義不應只停留在名次和獎項上。",
-                "en": "At PACDA’s Taoli World Dance Competition, we believe that the value of a dance competition goes far beyond rankings and awards."
+                "zh": "在泛美國際桃李杯，我們始終相信，舞蹈比賽的意義不應只停留在名次和獎項上。",
+                "en": "At the Taoli World Dance Competition, we believe that the value of a dance competition goes far beyond rankings and awards."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "對孩子來說，一次用心準備的作品、一次專業評審的點評，以及一次與不同地區舞者的交流，都可能成為學習路上值得珍藏的經歷。",
-                "en": "For young dancers, preparing a piece with care, receiving feedback from professional judges, and connecting with dancers from other regions can all become meaningful experiences to treasure throughout their learning journey."
+                "zh": "對於孩子來說，一次認真準備的作品、一次專業評委的點評、一次與不同地區舞者的交流，都可能成為學習道路上值得珍藏的經歷。",
+                "en": "For young dancers, preparing a piece with care, receiving feedback from professional judges, or connecting with dancers from other regions can each become a treasured part of their learning journey."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "對老師和舞蹈機構來說，國際賽事也是展示教學成果、交流作品和精進專業的平台。",
-                "en": "For teachers and dance organizations, international competitions also provide a platform to showcase teaching achievements, share choreography, and develop professionally."
+                "zh": "對於老師和舞蹈機構來說，國際賽事也是教學成果展示、作品交流和專業學習的平台。",
+                "en": "For teachers and dance schools, international competitions also provide a platform to showcase students’ progress, share works, and pursue professional learning."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "對中國舞而言，我們更希望透過長期的舞蹈教育、國際賽事和文化交流，讓越來越多人有機會學習並理解中國舞。",
+                "zh": "對於中國舞而言，我們更希望通過長期的舞蹈教育、國際賽事和文化交流，讓越來越多的人有機會學習中國舞、理解中國舞。",
                 "en": "When it comes to Chinese dance, we hope that sustained dance education, international competitions, and cultural exchange will give more and more people the opportunity to learn about and understand this art form."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "一支優秀的作品，可以讓世界看見中國舞之美；一個持續發展的國際交流平台，則能讓更多人理解並傳承這份美。",
-                "en": "An outstanding performance can show the world the beauty of Chinese dance. A thriving international exchange platform can help more people understand and carry that beauty forward."
+                "zh": "一支優秀的作品，可以讓世界看到中國舞的美；一個持續發展的國際交流平台，則能讓這份美被更多人理解和傳承。",
+                "en": "An outstanding performance can show the world the beauty of Chinese dance. A thriving platform for international exchange can help more people understand and carry that beauty forward."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "從各地海選到區域半決賽，再到紐約全球總決賽，我們希望連結的不只是不同的賽場，更是世界各地熱愛舞蹈的人們。",
-                "en": "From auditions around the world to regional semifinals and the Global Finals in New York, we aim to connect not only competition stages, but also people who share a love of dance across the globe."
+                "zh": "從各地海選到地區半決賽，再到紐約全球總決賽，我們希望連接的不只是不同的賽場，更是世界各地熱愛舞蹈的人們。",
+                "en": "From local auditions to regional semifinals and the Global Finals in New York, we aim to connect not only stages around the world, but also people everywhere who share a love of dance."
             }
         },
         {
@@ -446,67 +466,67 @@
             "type": "heading",
             "text": {
                 "zh": "全球海選報名",
-                "en": "Registration for Global Auditions"
+                "en": "Global Audition Registration"
             }
         },
         {
             "type": "heading",
             "text": {
-                "zh": "2027 年 2 月線上區域半決賽報名",
+                "zh": "2027年2月線上地區半決賽報名",
                 "en": "Registration for the February 2027 Online Regional Semifinals"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "其他地區賽事的具體報名安排，以及中國各地賽區的最新資訊，將透過大賽官方管道陸續發布。",
-                "en": "Details on registration for competitions in other regions, along with the latest information about regional events across China, will be announced through the competition’s official channels."
+                "zh": "其他地區賽事的具體報名安排及中國各地賽區最新資訊，將通過大賽官方渠道陸續發布。",
+                "en": "Registration details for other regional competitions, along with the latest updates on regional events in China, will be announced through the competition’s official channels."
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "歡迎全球舞蹈學校、舞蹈機構、教師及舞者關注新賽季賽事動態，共同參與。",
-                "en": "Dance schools, organizations, teachers, and dancers around the world are invited to follow the new season’s announcements and take part."
+                "en": "Dance schools, organizations, teachers, and dancers around the world are invited to follow the new season’s updates and take part."
             }
         },
         {
             "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-6.jpg"
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-12.jpg"
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "從世界各地出發，相約紐約！",
-                "en": "From around the world, let’s meet in New York!"
+                "en": "From Around the World, Let’s Meet in New York!"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "從各地出發，匯聚同一舞台",
+                "zh": "從各地出發，同登一座舞台",
                 "en": "FROM EVERY REGION, TO ONE STAGE"
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "以舞為橋，連結世界。",
-                "en": "Let dance be a bridge that connects the world."
+                "zh": "以舞為橋，連接世界。",
+                "en": "Building Bridges Across the World Through Dance."
             }
         },
         {
             "type": "paragraph",
             "text": {
                 "zh": "讓更多舞者擁有交流的機會，讓更多優秀作品被看見，讓中華舞蹈文化在國際交流中不斷傳承與發展。",
-                "en": "Creating more opportunities for dancers to connect, bringing more outstanding performances into the spotlight, and helping Chinese dance culture continue to thrive and grow through international exchange."
+                "en": "Creating more opportunities for dancers to connect, bringing more outstanding works into the spotlight, and helping Chinese dance culture thrive through international exchange."
             }
         },
         {
             "type": "paragraph",
             "text": {
-                "zh": "2026–2027，PACDA 泛美國際桃李盃期待與你再次相聚！",
-                "en": "In 2026–2027, PACDA’s Taoli World Dance Competition looks forward to welcoming you back!"
+                "zh": "2026–2027，泛美國際桃李杯期待與你再次相聚！",
+                "en": "In 2026–2027, the Taoli World Dance Competition looks forward to welcoming you back!"
             }
         },
         {
@@ -539,7 +559,7 @@
         },
         {
             "type": "image",
-            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-7.jpg"
+            "src": "wx-cache/images/wx-mbsl4itxDIaN-F1_RRElqQ-13.jpg"
         }
     ]
 }
