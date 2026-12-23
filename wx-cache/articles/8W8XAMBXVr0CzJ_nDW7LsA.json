@@ -204,7 +204,7 @@
             }
         },
         {
-            "type": "heading",
+            "type": "paragraph",
             "text": {
                 "zh": "不是規劃出來的，是被人在一片看",
                 "en": "It wasn’t mapped out. People made it, one step at a time, in a place no one could"
@@ -229,6 +229,13 @@
             "text": {
                 "zh": "它自己按下了「開始」。",
                 "en": "PACDA pressed “start” on its own."
+            }
+        },
+        {
+            "type": "heading",
+            "text": {
+                "zh": "✦　　✦　　✦",
+                "en": "✦　　✦　　✦"
             }
         },
         {
